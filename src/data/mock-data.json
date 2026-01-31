@@ -1,0 +1,33 @@
+{
+  "jobs": [
+    { "id": 1, "title": "Senior Frontend Developer", "companyId": 1, "location": "New York, NY", "jobType": "Remote", "salary": 150000, "experienceLevel": "Senior", "skills": ["React", "TypeScript", "GraphQL"], "postedDate": "2023-10-26T10:00:00Z" },
+    { "id": 2, "title": "Junior Backend Developer", "companyId": 2, "location": "San Francisco, CA", "jobType": "Hybrid", "salary": 80000, "experienceLevel": "Junior", "skills": ["Node.js", "MongoDB"], "postedDate": "2023-10-20T10:00:00Z" },
+    { "id": 3, "title": "Full Stack Developer", "companyId": 1, "location": "Remote", "jobType": "Remote", "salary": 120000, "experienceLevel": "Mid", "skills": ["React", "Node.js", "TypeScript"], "postedDate": "2023-10-15T10:00:00Z" },
+    { "id": 4, "title": "UI Designer", "companyId": 3, "location": "Boston, MA", "jobType": "Onsite", "salary": 70000, "experienceLevel": "Junior", "skills": ["Figma", "CSS"], "postedDate": "2023-10-10T10:00:00Z" },
+    { "id": 5, "title": "Data Scientist", "companyId": 4, "location": "Remote", "jobType": "Remote", "salary": 140000, "experienceLevel": "Senior", "skills": ["Python", "ML"], "postedDate": "2023-10-05T10:00:00Z" },
+
+    { "id": 6, "title": "React Developer", "companyId": 2, "location": "Remote", "jobType": "Remote", "salary": 100000, "experienceLevel": "Mid", "skills": ["React", "JavaScript"], "postedDate": "2023-10-01T10:00:00Z" },
+    { "id": 7, "title": "Angular Developer", "companyId": 2, "location": "Hybrid", "jobType": "Hybrid", "salary": 95000, "experienceLevel": "Mid", "skills": ["Angular", "TypeScript"], "postedDate": "2023-09-28T10:00:00Z" },
+    { "id": 8, "title": "Mobile App Developer", "companyId": 3, "location": "Remote", "jobType": "Remote", "salary": 110000, "experienceLevel": "Mid", "skills": ["React Native"], "postedDate": "2023-09-25T10:00:00Z" },
+    { "id": 9, "title": "DevOps Engineer", "companyId": 4, "location": "Onsite", "jobType": "Onsite", "salary": 130000, "experienceLevel": "Senior", "skills": ["AWS", "Docker"], "postedDate": "2023-09-20T10:00:00Z" },
+    { "id": 10, "title": "QA Engineer", "companyId": 1, "location": "Remote", "jobType": "Remote", "salary": 60000, "experienceLevel": "Junior", "skills": ["Testing"], "postedDate": "2023-09-15T10:00:00Z" },
+
+    { "id": 11, "title": "Software Engineer", "companyId": 1, "location": "Remote", "jobType": "Remote", "salary": 105000, "experienceLevel": "Mid", "skills": ["React", "Node.js"], "postedDate": "2023-09-10T10:00:00Z" },
+    { "id": 12, "title": "Product Manager", "companyId": 3, "location": "Hybrid", "jobType": "Hybrid", "salary": 125000, "experienceLevel": "Senior", "skills": ["Management"], "postedDate": "2023-09-05T10:00:00Z" },
+    { "id": 13, "title": "Frontend Intern", "companyId": 2, "location": "Remote", "jobType": "Remote", "salary": 30000, "experienceLevel": "Internship", "skills": ["HTML", "CSS"], "postedDate": "2023-09-01T10:00:00Z" },
+    { "id": 14, "title": "Backend Intern", "companyId": 2, "location": "Remote", "jobType": "Remote", "salary": 35000, "experienceLevel": "Internship", "skills": ["Node.js"], "postedDate": "2023-08-28T10:00:00Z" },
+    { "id": 15, "title": "Cloud Engineer", "companyId": 4, "location": "Onsite", "jobType": "Onsite", "salary": 135000, "experienceLevel": "Senior", "skills": ["AWS"], "postedDate": "2023-08-25T10:00:00Z" },
+
+    { "id": 16, "title": "Python Developer", "companyId": 4, "location": "Remote", "jobType": "Remote", "salary": 90000, "experienceLevel": "Mid", "skills": ["Python"], "postedDate": "2023-08-20T10:00:00Z" },
+    { "id": 17, "title": "Java Developer", "companyId": 1, "location": "Hybrid", "jobType": "Hybrid", "salary": 115000, "experienceLevel": "Mid", "skills": ["Java"], "postedDate": "2023-08-15T10:00:00Z" },
+    { "id": 18, "title": "AI Engineer", "companyId": 4, "location": "Remote", "jobType": "Remote", "salary": 160000, "experienceLevel": "Senior", "skills": ["Python", "ML"], "postedDate": "2023-08-10T10:00:00Z" },
+    { "id": 19, "title": "Game Developer", "companyId": 3, "location": "Onsite", "jobType": "Onsite", "salary": 85000, "experienceLevel": "Mid", "skills": ["Unity"], "postedDate": "2023-08-05T10:00:00Z" },
+    { "id": 20, "title": "Database Admin", "companyId": 2, "location": "Hybrid", "jobType": "Hybrid", "salary": 95000, "experienceLevel": "Senior", "skills": ["SQL"], "postedDate": "2023-08-01T10:00:00Z" }
+  ],
+  "companies": [
+    { "id": 1, "name": "Tech Solutions Inc.", "size": "1000+", "description": "Tech company" },
+    { "id": 2, "name": "CodeWorks", "size": "500+", "description": "Software company" },
+    { "id": 3, "name": "DesignHub", "size": "200+", "description": "Design company" },
+    { "id": 4, "name": "DataCorp", "size": "800+", "description": "Data company" }
+  ]
+}
